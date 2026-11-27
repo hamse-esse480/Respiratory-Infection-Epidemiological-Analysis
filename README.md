@@ -1,22 +1,108 @@
-# R_Project_01 — Epidemiological Analysis Portfolio
+# Epidemiological Analysis of Respiratory Infection in Digaale IDP Camp, Somaliland
 
-This repository presents the R workflow, analysis scripts, selected aggregate results, figures, data dictionary, and report for an epidemiological project examining respiratory infection/pneumonia, social contacts, household characteristics, and child nutrition in Digaale IDP Camp, Somaliland.
+## Project Overview
 
-## Repository contents
-- `02_R_Scripts/`: all 20 project R scripts, including audit and results-review scripts.
-- `04_Results_Tables/`: aggregate/descriptive/model output tables and project checks. Individual-level review files and ID-linkage objects are excluded.
-- `05_Figures/`: project figures.
-- `06_Report/`: the corrected report file and its save-check record. The report is retained as a project artifact, but it should be reviewed and completed before being treated as a final academic publication.
-- `01_Data/data_dictionary.xlsx`: variable/data dictionary only.
+This project presents an epidemiological analysis of respiratory infection/pneumonia and related social contact patterns, household characteristics, and child nutrition in Digaale IDP Camp, Somaliland.
 
-## Privacy and data availability
-Participant-level raw data, cleaned individual-level datasets, ID-linkage objects, and row-level review files are not included because they may contain identifiable or sensitive participant information. Do not add them to a public repository unless you have documented authorization and have completed a privacy review.
+The project uses R for data management, cleaning, descriptive analysis, statistical analysis, and presentation of epidemiological findings.
 
-## Reproducibility
-The scripts are provided for transparency. A full end-to-end rerun requires authorized source data and the expected folder structure. Some audit scripts may contain local path assumptions and may need their paths adjusted before use. The presence of scripts and outputs does not mean every script has been runtime-tested from this public copy.
+## Study Objectives
 
-## Report status
-The report is included so the portfolio retains the work product. Before external academic use, verify and complete the study setting, study period, ethics/informed-consent statements, references, and all reported values against approved study records.
+1. To describe the occurrence of pneumonia among the study participants.
+2. To assess household characteristics related to the study population.
+3. To describe social contact patterns among the study participants.
+4. To examine child nutrition characteristics among children aged 6–59 months.
+5. To present the epidemiological findings using tables, figures, and a final report.
 
-## Responsible use
-This repository is for educational/portfolio presentation. Respect participant confidentiality, research permissions, and applicable institutional requirements.
+## Dataset
+
+The project includes several related datasets and analytical components.
+
+- Main study participants: 509
+- Pneumonia cases: 169 (33.2%)
+- Social contact records: 4,731
+- Household records: 464
+- Children included in nutrition analysis: 170
+- R analysis scripts: 17
+- Results tables: 125
+- Figures: 9
+
+**Main outcome:** Pneumonia status.
+
+*Note: The different datasets have different sample sizes. Their records should not be assumed to be individually linked unless the linkage is documented.*
+
+## Methods of Analysis
+
+- Data importation and assessment
+- Data cleaning and validation
+- Descriptive epidemiological analysis
+- Analysis of pneumonia occurrence
+- Household characteristics analysis
+- Social contact pattern analysis
+- Child nutrition analysis
+- Statistical analysis and results presentation
+- Data visualization
+- Epidemiological report preparation
+
+## Key Findings
+
+- A total of 509 participants were included in the main analysis.
+- Pneumonia was identified in 169 participants (33.2%).
+- A total of 4,731 social contact records were analyzed.
+- Household characteristics were assessed using 464 household records.
+- Child nutrition characteristics were analyzed among 170 children aged 6–59 months.
+
+These findings describe the analyzed study data and should not be interpreted as evidence of causation.
+
+## Software and Packages
+
+- R
+- RStudio
+- tidyverse
+- dplyr
+- ggplot2
+- readr
+- tidyr
+- Other R packages used in the analysis scripts
+
+## Project Structure
+
+```text
+R_Project_01/
+│
+├── R_Project_01.Rproj
+├── README.md
+├── DATA_AND_PRIVACY_NOTICE.md
+├── PUBLICATION_CHECKLIST.md
+│
+├── 01_Data/
+│   └── data_dictionary.xlsx
+│
+├── 02_R_Scripts/
+│   ├── 01–17 Epidemiological Analysis Scripts
+│
+├── 04_Results_Tables/
+│   └── Aggregate and Analytical Results
+│
+├── 05_Figures/
+│   └── Epidemiological Figures
+│
+└── 06_Report/
+    └── 17_Final_Epidemiological_Report_CORRECTED.docx
+```
+
+## Data Privacy and Availability
+
+Participant-level raw data, cleaned individual-level datasets, ID-linkage files, and selected privacy-sensitive review files are excluded from this repository to protect participant confidentiality.
+
+The data dictionary is included for documentation purposes. Access to the original datasets requires appropriate authorization.
+
+## Report Status
+
+The epidemiological report is included as a project document. Before academic publication or formal external use, the study setting, study period, ethics and informed-consent statements, references, and reported findings should be verified and completed using approved study records.
+
+## Note
+
+This project was developed for epidemiological research, statistical analysis, and professional portfolio presentation. The scripts and outputs document the analytical workflow; full reproduction requires authorized access to the original datasets and the appropriate project folder structure.
+
+The findings represent the analyzed study data and should be interpreted within the study's design, limitations, and data availability.
