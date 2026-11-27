@@ -1,0 +1,4 @@
+"Variable","Valid_N","Missing_N","Missing_Percentage","Mean","SD","Median","IQR","Minimum","Maximum"
+"Total rooms",464,430,48.1,1.09,0.36,1,0,1,4
+"Sleeping rooms",32,862,96.4,1.84,0.57,2,0,1,4
+"Household members",464,430,48.1,4.41,2.68,4,4,1,12

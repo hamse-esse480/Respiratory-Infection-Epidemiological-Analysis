@@ -1,0 +1,10 @@
+"Predictor","OR","Lower_95_CI","Upper_95_CI","P_value"
+"(Intercept)",0.489,0.271,0.882,0.0175
+"participant_sexmale",1.343,0.881,2.045,0.17
+"participant_age_group_sample<2",2.261,1.095,4.667,0.0274
+"participant_age_group_sample2-5",2.184,1.113,4.286,0.0231
+"participant_age_group_sample6-14",0.96,0.459,2.005,0.9132
+"participant_age_group_sample30-49",0.752,0.334,1.693,0.4914
+"participant_age_group_sample50+",0.238,0.101,0.563,0.0011
+"contacts_centered",1.021,0.959,1.086,0.5188
+"contacts_centered_sq",0.985,0.972,0.998,0.0198

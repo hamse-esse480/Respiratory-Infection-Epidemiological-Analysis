@@ -1,0 +1,6 @@
+"Variable","Total","Missing","Missing_Percentage"
+"pneumonia",509,0,0
+"pneumonia_status",509,0,0
+"participant_sex",509,0,0
+"participant_age_group_sample",509,0,0
+"morbidities_pneumonia_time",509,340,66.8

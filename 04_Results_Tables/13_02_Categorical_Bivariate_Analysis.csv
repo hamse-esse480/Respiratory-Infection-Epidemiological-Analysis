@@ -1,0 +1,8 @@
+"Variable","Sample_Size","Test","Chi_Square","Degrees_of_Freedom","P_Value","Cramers_V","Minimum_Expected"
+"participant_sex",509,"Pearson Chi-square",8.781,1,0.00304423941891926,0.131,57.11
+"participant_age_group_sample",509,"Pearson Chi-square",62.582,5,3.55356346772101e-12,0.351,19.59
+"occupation",509,"Chi-square with simulated p-value",23.183,10,0.0074992500749925,0.213,0.66
+"travel_0_5km",509,"Chi-square with simulated p-value",1.706,5,0.908309169083092,0.058,0.66
+"travel_5_10km",509,"Chi-square with simulated p-value",1.013,5,0.959004099590041,0.045,1
+"travel_10_50km",509,"Chi-square with simulated p-value",6.356,6,0.371762823717628,0.112,0.33
+"travel_50km_gt",509,"Chi-square with simulated p-value",3.945,6,0.797220277972203,0.088,0.33

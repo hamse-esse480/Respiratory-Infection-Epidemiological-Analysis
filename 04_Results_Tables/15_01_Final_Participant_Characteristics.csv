@@ -1,0 +1,32 @@
+"Variable","Category","Frequency","Percentage"
+"participant_sex","male",172,33.8
+"participant_sex","female",337,66.2
+"participant_age_group_sample","<2",75,14.7
+"participant_age_group_sample","2-5",119,23.4
+"participant_age_group_sample","6-14",83,16.3
+"participant_age_group_sample","15-29",59,11.6
+"participant_age_group_sample","30-49",65,12.8
+"participant_age_group_sample","50+",108,21.2
+"stype","female-15-29",42,8.3
+"stype","female-2-5",62,12.2
+"stype","female-30-49",55,10.8
+"stype","female-50+",87,17.1
+"stype","female-6-14",48,9.4
+"stype","female-<2",43,8.4
+"stype","male-15-29",17,3.3
+"stype","male-2-5",57,11.2
+"stype","male-30-49",10,2
+"stype","male-50+",21,4.1
+"stype","male-6-14",35,6.9
+"stype","male-<2",32,6.3
+"occupation","Pre-school child",49,9.6
+"occupation","School/college/university student",34,6.7
+"occupation","Office worker",2,0.4
+"occupation","Shop worker",24,4.7
+"occupation","Manual worker",21,4.1
+"occupation","Market salesman",7,1.4
+"occupation","Household",343,67.4
+"occupation","Unemployed",11,2.2
+"occupation","Retired",9,1.8
+"occupation","Keeping animals",2,0.4
+"occupation","other",7,1.4

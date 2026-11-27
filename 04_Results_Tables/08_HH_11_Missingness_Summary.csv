@@ -1,0 +1,14 @@
+"Variable","Total","Non_missing","Missing","Missing_Percentage"
+"id",894,894,0,0
+"household_present",894,894,0,0
+"household_consent",894,489,405,45.3
+"rooms_total",894,464,430,48.1
+"rooms_sleep",894,32,862,96.4
+"water_source",894,464,430,48.1
+"house_leakage",894,464,430,48.1
+"house_draft",894,464,430,48.1
+"house_fuel",894,464,430,48.1
+"house_ventilation",894,464,430,48.1
+"house_settle",894,464,430,48.1
+"household_members",894,464,430,48.1
+"household_substance_use",894,464,430,48.1

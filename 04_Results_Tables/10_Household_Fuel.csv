@@ -1,0 +1,7 @@
+"Category","Frequency","Valid_Percentage","Overall_Percentage"
+"charcoal",75,16.2,8.4
+"charcoal; firewood",61,13.1,6.8
+"charcoal; LPG",1,0.2,0.1
+"firewood",189,40.7,21.1
+"firewood; charcoal",138,29.7,15.4
+"Missing",430,NA,48.1

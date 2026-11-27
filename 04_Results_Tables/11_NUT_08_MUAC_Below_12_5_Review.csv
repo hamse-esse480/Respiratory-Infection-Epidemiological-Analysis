@@ -1,0 +1,7 @@
+"id","participant_sex","participant_age_days","age_months","weight","height","height_type","muac","oedema"
+108,"male",365,11.9917864476386,7.7,72.2,"height",11.7,"Mild: both feet and ankles"
+122,NA,365,11.9917864476386,6.85,69.3,"length",12,"Absent"
+142,"female",243,7.98357289527721,7.1,69,"length",12,"Absent"
+168,"female",304,9.98767967145791,7.4,71.7,"length",12,"Absent"
+27,"female",548,18.0041067761807,6.4,69.3,"length",12.2,"Absent"
+61,"male",456,14.9815195071869,7.6,72.4,"length",12.3,"Absent"

@@ -1,0 +1,15 @@
+"Category","Frequency","Valid_Percentage","Overall_Percentage"
+"Khat",41,8.8,4.6
+"Khat; Smoke",39,8.4,4.4
+"Khat; Smoke; Snuff",5,1.1,0.6
+"Khat; Snuff",5,1.1,0.6
+"None",289,62.3,32.3
+"Smoke",4,0.9,0.4
+"Smoke; Khat",62,13.4,6.9
+"Smoke; Khat; Snuff",13,2.8,1.5
+"Smoke; Snuff",1,0.2,0.1
+"Smoke; Snuff; Khat",1,0.2,0.1
+"Snuff",2,0.4,0.2
+"Snuff; Khat",1,0.2,0.1
+"Snuff; Khat; Smoke",1,0.2,0.1
+"Missing",430,NA,48.1

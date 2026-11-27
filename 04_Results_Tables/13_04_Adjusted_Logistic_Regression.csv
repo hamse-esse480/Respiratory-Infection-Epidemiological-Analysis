@@ -1,0 +1,10 @@
+"Variable","Odds_Ratio","Lower_95_CI","Upper_95_CI","P_Value"
+"(Intercept)",0.321,0.141,0.732,0.0069
+"participant_sexmale",1.301,0.857,1.974,0.2173
+"participant_age_group_sample<2",2.315,1.115,4.803,0.0242
+"participant_age_group_sample2-5",2.213,1.106,4.43,0.0248
+"participant_age_group_sample6-14",0.896,0.423,1.896,0.7733
+"participant_age_group_sample30-49",0.698,0.312,1.561,0.3819
+"participant_age_group_sample50+",0.245,0.103,0.581,0.0014
+"household_size",1.02,0.934,1.113,0.6602
+"contacts_total",1.017,0.961,1.078,0.5543

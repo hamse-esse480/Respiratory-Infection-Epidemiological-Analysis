@@ -1,0 +1,20 @@
+"Variable","Category","Frequency","Percentage"
+"water_source","don’t know",1,0.2
+"water_source","rainwater collection",7,1.5
+"water_source","tanker truck",456,98.3
+"house_leakage","no",123,26.5
+"house_leakage","yes",341,73.5
+"house_draft","no",126,27.2
+"house_draft","yes",338,72.8
+"house_fuel","charcoal",75,16.2
+"house_fuel","charcoal; LPG",1,0.2
+"house_fuel","charcoal; firewood",61,13.1
+"house_fuel","firewood",189,40.7
+"house_fuel","firewood; charcoal",138,29.7
+"house_ventilation","cook outside",308,66.4
+"house_ventilation","no",49,10.6
+"house_ventilation","yes",107,23.1
+"house_settle","1-2 years ago",39,8.4
+"house_settle","2-3 years ago",31,6.7
+"house_settle","<1 year ago",27,5.8
+"house_settle",">3 years ago",367,79.1

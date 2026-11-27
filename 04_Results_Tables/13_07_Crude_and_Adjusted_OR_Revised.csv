@@ -1,0 +1,17 @@
+"Model","Variable","OR","Lower_95_CI","Upper_95_CI","P_Value"
+"Crude OR","(Intercept)",0.343,0.159,0.741,0.0065
+"Crude OR","participant_sexmale",1.297,0.854,1.967,0.2222
+"Crude OR","participant_age_group_sample<2",2.381,1.16,4.888,0.018
+"Crude OR","participant_age_group_sample2-5",2.305,1.18,4.505,0.0146
+"Crude OR","participant_age_group_sample6-14",0.928,0.446,1.931,0.842
+"Crude OR","participant_age_group_sample30-49",0.7,0.313,1.564,0.3839
+"Crude OR","participant_age_group_sample50+",0.238,0.101,0.561,0.001
+"Crude OR","contacts_total",1.019,0.962,1.079,0.5181
+"Adjusted OR","(Intercept)",0.343,0.159,0.741,0.0065
+"Adjusted OR","participant_sexmale",1.297,0.854,1.967,0.2222
+"Adjusted OR","participant_age_group_sample<2",2.381,1.16,4.888,0.018
+"Adjusted OR","participant_age_group_sample2-5",2.305,1.18,4.505,0.0146
+"Adjusted OR","participant_age_group_sample6-14",0.928,0.446,1.931,0.842
+"Adjusted OR","participant_age_group_sample30-49",0.7,0.313,1.564,0.3839
+"Adjusted OR","participant_age_group_sample50+",0.238,0.101,0.561,0.001
+"Adjusted OR","contacts_total",1.019,0.962,1.079,0.5181

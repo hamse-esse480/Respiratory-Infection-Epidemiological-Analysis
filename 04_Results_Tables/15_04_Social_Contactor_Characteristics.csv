@@ -1,0 +1,15 @@
+"Variable","Category","Frequency","Percentage"
+"participant_sex","male",172,33.8
+"participant_sex","female",337,66.2
+"contacts_day","Friday",155,30.5
+"contacts_day","Monday",95,18.7
+"contacts_day","Saturday",83,16.3
+"contacts_day","Sunday",45,8.8
+"contacts_day","Thursday",1,0.2
+"contacts_day","Tuesday",47,9.2
+"contacts_day","Wednesday",83,16.3
+"contacts_other_est","1-2",8,1.6
+"contacts_other_est","3-5",31,6.1
+"contacts_other_est","6-10",111,21.8
+"contacts_other_est","11-20",178,35
+"contacts_other_est",">20",181,35.6

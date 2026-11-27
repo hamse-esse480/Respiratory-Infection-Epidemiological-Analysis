@@ -1,0 +1,7 @@
+"Category","Frequency","Valid_Percentage","Overall_Percentage"
+"<15min",584,12.3,12.3
+"15min-1h",733,15.5,15.5
+"1h-2h",611,12.9,12.9
+"2h-4h",822,17.4,17.4
+">4h",1981,41.9,41.9
+"Missing",0,NA,0

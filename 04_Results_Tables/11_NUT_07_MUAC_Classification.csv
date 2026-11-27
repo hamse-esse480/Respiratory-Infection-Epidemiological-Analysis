@@ -1,0 +1,5 @@
+"muac_classification","Frequency","Percentage"
+"Age missing - cannot classify",1,0.6
+"Below 6 months - outside MUAC classification",5,2.9
+"Moderate MUAC category",6,3.4
+"Normal MUAC category",163,93.1

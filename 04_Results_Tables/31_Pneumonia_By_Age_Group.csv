@@ -1,0 +1,13 @@
+"participant_age_group_sample","pneumonia","n","Percentage"
+"<2",FALSE,36,48
+"<2",TRUE,39,52
+"2-5",FALSE,57,47.9
+"2-5",TRUE,62,52.1
+"6-14",FALSE,58,69.9
+"6-14",TRUE,25,30.1
+"15-29",FALSE,41,69.5
+"15-29",TRUE,18,30.5
+"30-49",FALSE,50,76.9
+"30-49",TRUE,15,23.1
+"50+",FALSE,98,90.7
+"50+",TRUE,10,9.3

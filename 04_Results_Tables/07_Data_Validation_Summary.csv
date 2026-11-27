@@ -1,0 +1,12 @@
+"Validation","Result"
+"Participant records",509
+"Unique participant contactor IDs",509
+"Contactor records",509
+"Unique contactor IDs",509
+"Participant-contactor IDs match",1
+"Contactee records",4731
+"Contactee IDs not found in contactors",0
+"Contactors without contactee records",2
+"Household records",894
+"Nutrition records",177
+"Nutrition household IDs not found in households",0

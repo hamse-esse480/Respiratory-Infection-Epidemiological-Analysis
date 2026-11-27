@@ -1,0 +1,10 @@
+"Variable","Category","Frequency","Percentage"
+"participant_sex","male",81,48.5
+"participant_sex","female",86,51.5
+"nutrition_age_group","12-23 months",43,25.3
+"nutrition_age_group","24-59 months",107,62.9
+"nutrition_age_group","6-11 months",20,11.8
+"muac_classification","Moderate MUAC category",6,3.6
+"muac_classification","Normal MUAC category",163,96.4
+"oedema","Absent",164,99.4
+"oedema","Mild: both feet and ankles",1,0.6
